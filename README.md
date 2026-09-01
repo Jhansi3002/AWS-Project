@@ -1,21 +1,18 @@
-Static Weather Prediction Website on AWS
+"Static Weather Prediction Website on AWS"
 
-Project Overview
-
+Project Overview:
 This project demonstrates the deployment of a static weather prediction website on the AWS Cloud using Amazon S3 and Amazon CloudFront.
 The website is developed using HTML, CSS, and JavaScript. The static website files are stored in an Amazon S3 bucket and delivered through Amazon CloudFront.
 The application allows users to enter an Indian city and retrieve weather information using the Open-Meteo API.
 
-Objective
-
+Objective:
 Deploy a static website on AWS.
 Host website files using Amazon S3.
 Configure Amazon CloudFront for content delivery.
 Integrate a weather API with a static website.
 Gain practical experience with AWS cloud deployment.
 
-Technologies Used
-
+Technologies Used:
 Technology	Purpose
 HTML	Website structure
 CSS	Website styling and responsive layout
@@ -25,8 +22,7 @@ Amazon CloudFront	Content delivery
 Open-Meteo API	Weather data
 OpenStreetMap Nominatim API	City geocoding
 
-Application Features
-
+Application Features:
 Search weather by Indian city
 Display current temperature
 Display current weather conditions
@@ -35,7 +31,7 @@ Responsive web interface
 Dynamic weather data using an API
 Fallback sample data when API requests fail
 
-AWS Architecture
+AWS Architecture:
                  User
                    |
                    v
@@ -56,7 +52,7 @@ AWS Architecture
    Open-Meteo API    Nominatim API
     Weather Data     City Location
 
-Implementation
+Implementation:
 1. Prepare Website
 A static weather prediction website was prepared using HTML, CSS, and JavaScript.
 The application contains a city search field and displays current weather information and an hourly forecast.
@@ -82,7 +78,7 @@ Hourly temperature
 Hourly weather conditions
 The application also includes sample fallback data if an API request fails.
 
-Project Workflow
+Project Workflow:
 
 User enters city
        ↓
@@ -98,7 +94,7 @@ JavaScript processes response
        ↓
 Weather information displayed
 
-Key Learnings
+Key Learnings:
 Through this project, I gained hands-on experience with:
 Static website hosting using Amazon S3
 Uploading website files to S3
@@ -110,12 +106,11 @@ Deploying a web application on AWS
 
 The project documentation specifically identifies S3 static hosting and CloudFront configuration as the main AWS learning outcomes.
 
-Project Result
+Project Result:
 The static weather prediction website was deployed using Amazon S3 and made accessible through Amazon CloudFront.
 The application provides weather information for Indian cities by retrieving data from external APIs.
 
-Future Improvements
-
+Future Improvements:
 Add a custom domain using Amazon Route 53
 Add HTTPS configuration
 Provide more detailed weather information
@@ -123,6 +118,6 @@ Improve the user interface
 Add additional weather metrics
 Improve API error handling
 
-Project Status
+Project Status: 
 Completed
 
